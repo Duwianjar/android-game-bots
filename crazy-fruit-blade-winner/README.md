@@ -18,6 +18,7 @@ Panduan teknis dan catatan monetisasi untuk game **Crazy Fruit Blade Winner**.
 | **Instalasi Kedua** | **Tetap DANA dan awalnya bisa capai Rp15.000.** |
 | **Instalasi Ketiga** | Penarikan aman, tetapi cuma dapat sekitar Rp1.500. |
 | **Instalasi Keempat** | **Terblokir gara-gara bot juga.** |
+| **Instalasi Kelima** | **Aman DANA (penarikan Rp2.000, Rp2.000, dan Rp3.500).** |
 | **Iklan Slot** | Lumayan, tetapi rawan blokir iklan. |
 | **Rekomendasi Instalasi** | **Rekomendasi menengah.** Posisi prioritas 6 (di atas Color Power Pop). |
 | **Metode Pencairan** | DANA / Saldo e-wallet. |
