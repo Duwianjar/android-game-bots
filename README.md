@@ -60,6 +60,7 @@ Urutan ini dibuat dari catatan penarikan yang sudah ada. **Tidak ada data yang m
 | 25 | Sweet Fruit Slice | `com.sweet.fruitslice` | Per iklan Rp100-an di awal. | Pencairan menggunakan OVO nomor baru biar aman. | Update status lama: riwayat pengembang sama dengan Sweet Woodland Match (pantau ketat). | Belum ada catatan. | Belum ada catatan. | Rekomendasi paling terakhir; reward per iklan Rp100-an awal, pencairan wajib menggunakan OVO nomor baru biar aman. |
 | 26 | Fortuna Cut Fruit *(Cut Fruit)* | `com.fortuna.cutfruit` | Per iklan Rp100-an di awal. | Pencairan menggunakan OVO nomor baru biar aman. **Penarikan 1.000 aman dan cepat.** | Satu developer dengan Fortuna Bubble Shooter (UniteGrand Auto). | Belum ada catatan. | Belum ada catatan. | Samakan catatan Sweet Fruit Slice; per iklan Rp100-an awal, penarikan 1.000 aman dan cepat, gunakan OVO nomor baru biar aman. |
 | 27 | Fruit Slice Haven | `com.puzzlegames.fruitslicehaven` | Belum ada catatan. | Belum ada catatan. | Belum ada catatan. | Belum ada catatan. | DANA aman sekitar Rp200-an. | Developer: CorePlay Team. Instalasi ke-5 DANA aman sekitar Rp200-an. |
+| 28 | [Crazy Cans Sort](can-sort/) | `com.cans.game.crazy` | Belum ada catatan. | Belum ada catatan. | Belum ada catatan. | Belum ada catatan. | Aman, penarikan Rp2.000. | Developer BAE Publishing LLC; tersedia bot otomatis. Instalasi ke-5 penarikan Rp2.000 aman. |
 
 </div>
 
@@ -131,6 +132,7 @@ Keterangan kategori: game-game ini **susah, tetapi tetap cair**. Data pencairan 
 | 6 | Coin Sort Dash [RAWAN TERBLOKIR IKLAN] | `com.coin.sortdash.remove` | أحمد البكري خميس موسي | Developer sama dengan Bus Jam Parking. **3 kali penarikan:** Rp1.017, Rp627, dan Rp20 (Maks Rp1.017). Lumayan, tetapi rawan terblokir iklan. | Lumayan | [x] |
 | 7 | Pyramid Gem Blast | `com.pyramid.gem.blast` | أحمد البكري خميس موسي | Developer sama dengan Bus Jam Parking. **2 kali penarikan:** Rp490 dan Rp20 (Maks Rp490). **Instalasi ketiga DANA masih aman dan cair 300 aman.** | Belum dicatat | [ ] |
 | 7 | Fresh Veggie Pop | `com.fresh.veggie.pop` | Tidak tercantum / BAE Publishing LLC | **4 kali penarikan:** Rp20, Rp95, Rp256, dan Rp74 (Maks Rp256). Susah, tetapi tetap cair. | Belum dicatat | [ ] |
+| 7 | [Crazy Cans Sort](can-sort/) | `com.cans.game.crazy` | BAE Publishing LLC | Tema can sort puzzle. Tersedia bot otomatis. **Instalasi ke-5 penarikan Rp2.000 aman.** | Belum dicatat | [x] |
 | 7 | Bottle Jam Solver | `com.bottle.jam.solver` | Tidak tercantum / UNJIBBED LTD | Game susah, penarikan sedikit. **4 kali penarikan:** Rp206, Rp108, Rp200, dan Rp202 (Maks Rp206). | Belum dicatat | [ ] |
 | 7 | Gold Gems Journey | `com.gems.adventure.journey` | DKSHUBDeveloper / Ghulam Yaseen | Developer sama dengan Magical Gems Match 3. Tema match gems. **Penarikan 200 aman DANA.** **Instalasi ketiga DANA masih aman 200.** | Belum dicatat | [ ] |
 | 7 | Arrow Maze : Tower Guard | `com.oakever.arrows.tower.guard` | MIC3 / Michael Jones | Developer sama dengan Soda Pack Sort (di Daftar Blocked). Game tower guard / arrow maze. **3 kali penarikan:** Rp2.000, Rp1.000, dan Rp600 — semua DANA aman. | Belum dicatat | [ ] |
