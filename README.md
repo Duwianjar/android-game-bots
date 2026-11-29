@@ -8,7 +8,7 @@ Urutan aplikasi dan bot yang **wajib dipasang & dijalankan** di HP setelah resta
 
 1. **Bot Blocked Game Detector (`blocked-game-detector/`)**:
    - **Wajib di-install pertama kali** sebagai sistem proteksi dini di HP Android.
-   - Database detector disinkronkan dengan **Daftar Blocked terbaru (53 game)**.
+   - Database detector disinkronkan dengan **Daftar Blocked terbaru (52 game)**.
    - Berjalan sebagai service watchdog untuk memantau package yang terpasang di HP. Jika ada game berbahaya/blocked terpasang, langsung memunculkan alert agar akun DANA/perangkat tidak ikut terblokir.
 
 2. **Inject Iklan (`inject-iklan/` & `inject-iklan-android/`)**:
@@ -94,6 +94,7 @@ Keterangan kategori: game-game ini terasa paling cepat, tetapi relatif mudah ter
 | 2 | Woodland Tile Match **[RAWAN TERBLOKIR]** | `com.starlightgame.woodlandtilematcher` | ACM PROJECTS & AUTOMATION LTD / Elias Galvin | Belum ada catatan penarikan; rawan terblokir. | Belum dicatat | [x] |
 | 3 | Lucky Pop Crush | `com.starlightgame.luckypopcrusher` | ACM PROJECTS & AUTOMATION LTD / Elias Galvin | Penarikan 300 cair DANA. | Belum dicatat | [ ] |
 | 4 | Cut Fruit Winner | `com.starlightgame.cutfruitwinner` | ACM PROJECTS & AUTOMATION LTD / Elias Galvin | Game iris buah / fruit cutter. Instalasi pertama tidak ada catatan. **Instalasi kedua DANA aman sekitar 1.000-an. Instalasi ketiga penghasilan lumayan — perlu cek tarik.** | Belum dicatat | [ ] |
+| 5 | Crazy Tile Match Winner | `com.moonshotcube.crazytilematchwinner` | Elias Galvin | Penarikan 500 cair DANA di awal. Penarikan Rp200 aman. Dipindahkan keluar dari daftar Blocked. | Belum dicatat | [ ] |
 
 ## Lucky Food
 
@@ -281,15 +282,14 @@ Keterangan kategori: game-game ini **susah, tetapi tetap cair**. Data pencairan 
 | 42 | LuckyScrewSort | Belum diketahui | Belum diketahui | Penarikan Rp6.000 gagal dua kali; diduga tidak bisa memakai rekening DANA yang sama. |
 | 43 | Magic Star Crush Journey | `com.starlightgame.magicstarcrushjourney` | ACM PROJECTS & AUTOMATION LTD / Elias Galvin | **Instalasi pertama:** 1 kali penarikan Rp951, rawan terblokir. **Instalasi kedua:** DANA masih aman, penarikan sekitar Rp600-an. **Instalasi ketiga:** terblokir, tidak bisa tarik. |
 | 44 | Soccer Tap Guard | `goal.soccertap.guardfrenzy` | MIC3 / Michael Jones | Developer sama dengan Soda Pack Sort (Daftar Blocked). Penarikan 1.000 aman di awal; sekarang dipindahkan ke daftar Blocked. |
-| 45 | Crazy Tile Match Winner | `com.moonshotcube.crazytilematchwinner` | Elias Galvin | Penarikan 500 cair DANA di awal; sekarang dipindahkan ke daftar Blocked. |
-| 46 | Cute Fairy Blast Tale | `com.msxcleargamer.cutefairyblasttale` | DEVVVS 0043 | Penarikan Rp100 tidak cair. |
-| 47 | Dragon Arrow Escape *(Naga Panah / Dragons Escape)* | `com.arrows.dragon.escape.puzzle` | Financially Up | Tidak ketemu game aslinya yang awal (instalasi kedua DANA aman sekitar Rp1.000-an 2 kali). |
-| 48 | Cut Fruit Winner | `com.starlightgame.cutfruitwinner` | Starlight Game | Penarikan Rp1.200 tidak cair; tidak usah dicari lagi. |
-| 49 | MasterFlipKnifePro | `com.qieqiefruits.masterflipknifepro` | Belum diketahui | Penarikan Rp200 saja tidak cair. |
-| 50 | Cute Path | `com.cute.path.star.animal.jungle.fast` | Belum diketahui | Penarikan Rp200 saja tidak cair. |
-| 51 | Fun Drop *(Fun Drop: Treasure Ball)* | `com.dropf19unp.plba.treba` | Sher Gaming Studio | Penarikan susah dan aneh, buang-buang waktu. |
-| 52 | Juicy Blade: Fruit Slash *(Lucky Juicy Blade)* | `com.lucky.juicyBlasde` | DongYing SmartEnergy | Satu developer dengan Gem Pet Blast & Fruit Quest Master (Daftar Blocked #38 & #39); penarikan bermasalah/tidak cair. |
-| 53 | Magic Knife Blast | `com.starlightcube.magicknifeblast` | ACM PROJECTS & AUTOMATION LTD / Elias Galvin | Kemungkinan sama karena terhubung dengan Woodland & Magic Ocean (satu developer Elias Galvin / Starlight). |
+| 45 | Cute Fairy Blast Tale | `com.msxcleargamer.cutefairyblasttale` | DEVVVS 0043 | Penarikan Rp100 tidak cair. |
+| 46 | Dragon Arrow Escape *(Naga Panah / Dragons Escape)* | `com.arrows.dragon.escape.puzzle` | Financially Up | Tidak ketemu game aslinya yang awal (instalasi kedua DANA aman sekitar Rp1.000-an 2 kali). |
+| 47 | Cut Fruit Winner | `com.starlightgame.cutfruitwinner` | Starlight Game | Penarikan Rp1.200 tidak cair; tidak usah dicari lagi. |
+| 48 | MasterFlipKnifePro | `com.qieqiefruits.masterflipknifepro` | Belum diketahui | Penarikan Rp200 saja tidak cair. |
+| 49 | Cute Path | `com.cute.path.star.animal.jungle.fast` | Belum diketahui | Penarikan Rp200 saja tidak cair. |
+| 50 | Fun Drop *(Fun Drop: Treasure Ball)* | `com.dropf19unp.plba.treba` | Sher Gaming Studio | Penarikan susah dan aneh, buang-buang waktu. |
+| 51 | Juicy Blade: Fruit Slash *(Lucky Juicy Blade)* | `com.lucky.juicyBlasde` | DongYing SmartEnergy | Satu developer dengan Gem Pet Blast & Fruit Quest Master (Daftar Blocked #38 & #39); penarikan bermasalah/tidak cair. |
+| 52 | Magic Knife Blast | `com.starlightcube.magicknifeblast` | ACM PROJECTS & AUTOMATION LTD / Elias Galvin | Kemungkinan sama karena terhubung dengan Woodland & Magic Ocean (satu developer Elias Galvin / Starlight). |
 
 ## 🏢 Kategori Game Berdasarkan Pengembang
 

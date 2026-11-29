@@ -57,15 +57,14 @@ public class BlockedRegistry {
         list.add(new BlockedItem(42, "LuckyScrewSort", "", "Belum diketahui", "Penarikan Rp6.000 gagal dua kali; diduga tidak bisa memakai rekening DANA yang sama.", "luckyscrewsort", "lucky screw sort"));
         list.add(new BlockedItem(43, "Magic Star Crush Journey", "com.starlightgame.magicstarcrushjourney", "ACM PROJECTS & AUTOMATION LTD / Elias Galvin", "Instalasi pertama 951, kedua 600 aman, ketiga terblokir tidak bisa tarik.", "magicstarcrushjourney", "magic star crush journey"));
         list.add(new BlockedItem(44, "Soccer Tap Guard", "goal.soccertap.guardfrenzy", "MIC3 / Michael Jones", "Developer sama dengan Soda Pack Sort. Penarikan 1.000 aman di awal; dipindahkan ke daftar Blocked.", "soccertap.guardfrenzy", "soccer tap guard"));
-        list.add(new BlockedItem(45, "Crazy Tile Match Winner", "com.moonshotcube.crazytilematchwinner", "Elias Galvin", "Penarikan 500 cair DANA di awal; dipindahkan ke daftar Blocked.", "crazytilematchwinner", "crazy tile match winner"));
-        list.add(new BlockedItem(46, "Cute Fairy Blast Tale", "com.msxcleargamer.cutefairyblasttale", "DEVVVS 0043", "Penarikan Rp100 tidak cair.", "cutefairyblasttale", "cute fairy blast tale"));
-        list.add(new BlockedItem(47, "Dragon Arrow Escape (Naga Panah / Dragons Escape)", "com.arrows.dragon.escape.puzzle", "Financially Up", "Tidak ketemu game aslinya yang awal.", "arrows.dragon.escape", "dragon arrow escape"));
-        list.add(new BlockedItem(48, "Cut Fruit Winner", "com.starlightgame.cutfruitwinner", "Starlight Game", "Penarikan Rp1.200 tidak cair; tidak usah dicari lagi.", "starlightgame.cutfruitwinner", "cut fruit winner"));
-        list.add(new BlockedItem(49, "MasterFlipKnifePro", "com.qieqiefruits.masterflipknifepro", "Belum diketahui", "Penarikan Rp200 saja tidak cair.", "masterflipknifepro", "master flip knife pro"));
-        list.add(new BlockedItem(50, "Cute Path", "com.cute.path.star.animal.jungle.fast", "Belum diketahui", "Penarikan Rp200 saja tidak cair.", "cute.path.star.animal", "cute path"));
-        list.add(new BlockedItem(51, "Fun Drop (Fun Drop: Treasure Ball)", "com.dropf19unp.plba.treba", "Sher Gaming Studio", "Penarikan susah dan aneh, buang-buang waktu.", "dropf19unp.plba.treba", "fun drop"));
-        list.add(new BlockedItem(52, "Juicy Blade: Fruit Slash (Lucky Juicy Blade)", "com.lucky.juicyBlasde", "DongYing SmartEnergy", "Satu developer dengan Gem Pet Blast & Fruit Quest Master; penarikan bermasalah/tidak cair.", "lucky.juicyBlasde", "juicy blade"));
-        list.add(new BlockedItem(53, "Magic Knife Blast", "com.starlightcube.magicknifeblast", "ACM PROJECTS & AUTOMATION LTD / Elias Galvin", "Kemungkinan sama, terhubung dengan Woodland & Magic Ocean (Elias Galvin).", "starlightcube.magicknifeblast", "magic knife blast"));
+        list.add(new BlockedItem(45, "Cute Fairy Blast Tale", "com.msxcleargamer.cutefairyblasttale", "DEVVVS 0043", "Penarikan Rp100 tidak cair.", "cutefairyblasttale", "cute fairy blast tale"));
+        list.add(new BlockedItem(46, "Dragon Arrow Escape (Naga Panah / Dragons Escape)", "com.arrows.dragon.escape.puzzle", "Financially Up", "Tidak ketemu game aslinya yang awal.", "arrows.dragon.escape", "dragon arrow escape"));
+        list.add(new BlockedItem(47, "Cut Fruit Winner", "com.starlightgame.cutfruitwinner", "Starlight Game", "Penarikan Rp1.200 tidak cair; tidak usah dicari lagi.", "starlightgame.cutfruitwinner", "cut fruit winner"));
+        list.add(new BlockedItem(48, "MasterFlipKnifePro", "com.qieqiefruits.masterflipknifepro", "Belum diketahui", "Penarikan Rp200 saja tidak cair.", "masterflipknifepro", "master flip knife pro"));
+        list.add(new BlockedItem(49, "Cute Path", "com.cute.path.star.animal.jungle.fast", "Belum diketahui", "Penarikan Rp200 saja tidak cair.", "cute.path.star.animal", "cute path"));
+        list.add(new BlockedItem(50, "Fun Drop (Fun Drop: Treasure Ball)", "com.dropf19unp.plba.treba", "Sher Gaming Studio", "Penarikan susah dan aneh, buang-buang waktu.", "dropf19unp.plba.treba", "fun drop"));
+        list.add(new BlockedItem(51, "Juicy Blade: Fruit Slash (Lucky Juicy Blade)", "com.lucky.juicyBlasde", "DongYing SmartEnergy", "Satu developer dengan Gem Pet Blast & Fruit Quest Master; penarikan bermasalah/tidak cair.", "lucky.juicyBlasde", "juicy blade"));
+        list.add(new BlockedItem(52, "Magic Knife Blast", "com.starlightcube.magicknifeblast", "ACM PROJECTS & AUTOMATION LTD / Elias Galvin", "Kemungkinan sama, terhubung dengan Woodland & Magic Ocean (Elias Galvin).", "starlightcube.magicknifeblast", "magic knife blast"));
         ITEMS = Collections.unmodifiableList(list);
     }
 
