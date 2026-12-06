@@ -21,7 +21,7 @@ Panduan teknis dan catatan analisis penarikan saldo untuk game **Color Power Pop
 | **Instalasi Kelima** | **Penarikan aman via OVO nominal Rp11.000.** |
 | **Instalasi Keenam** | **Penarikan Rp4.000 dan Rp1.500 via OVO nomor baru aman; penarikan paling cepat 1 hari.** |
 | **Iklan Slot** | Lumayan (tersedia iklan slot untuk boost perolehan koin). |
-| **Rekomendasi Instalasi** | **Prioritas 5 (diturunkan 2 tingkat di bawah Woodland Tile Match).** Wajib pakai OVO nomor baru; penarikan paling cepat 1 hari. |
+| **Rekomendasi Instalasi** | **Prioritas 4 (di atas Fruit Blade Pop Crush & Woodland Tile Match).** Wajib pakai OVO nomor baru; penarikan paling cepat 1 hari. |
 | **Metode Pencairan** | DANA / Saldo e-wallet. |
 
 ---
