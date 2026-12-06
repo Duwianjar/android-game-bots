@@ -15,8 +15,12 @@ Panduan teknis dan catatan monetisasi untuk game **Fruit Blade Pop Crush**.
 | Parameter | Keterangan |
 |---|---|
 | **Instalasi Pertama** | Tersedia bot guardian otomatis; rawan terblokir. Belum ada catatan penarikan awal. |
-| **Instalasi Kedua** | **Penarikan kedua perlu pakai OVO atau tidak bisa rekening yang sama.** |
-| **Rekomendasi Instalasi** | **Semi rekomendasi.** Gunakan opsi OVO atau rekening berbeda saat melakukan penarikan di instalasi kedua. |
+| **Instalasi Kedua** | **Penarikan kedua perlu pakai OVO nomor baru.** |
+| **Instalasi Ketiga** | Belum ada catatan. |
+| **Instalasi Keempat** | **Penarikan Rp10.000 aman dan cepat pakai OVO.** Jangan WD sebelum saldo Rp25.000 kalau bisa. |
+| **Instalasi Kelima** | **Aman, penarikan Rp2.000, Rp1.000, dan Rp2.000.** |
+| **Instalasi Keenam** | **Terblokir (seperti Woodland).** |
+| **Rekomendasi Instalasi** | **Prioritas 6 (di bawah Woodland Tile Match).** Gunakan OVO nomor baru mulai instalasi kedua. |
 | **Metode Pencairan** | DANA / OVO / Rekening Baru. |
 
 ---
