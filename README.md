@@ -256,6 +256,18 @@ Hasil cek lain pada hari yang sama (status dari riwayat di game, belum dicocokka
 - **Riwayat kosong:** Bubble Crush, Dessert Crush, Universe Match, Garden Badges.
 - **Belum terbaca:** Sea Synth, Cute Fairy Blast Tale, Gem Pet Blast, Fun Drop.
 
+### Soft Blocked: hanya peringatan
+
+Pernah dicatat tidak cair atau bermasalah, tetapi pada cek 25 Desember 2026 riwayat di game menunjukkan penarikan berhasil atau diajukan. Di aplikasi Blocked Game Detector, game ini hanya diberi peringatan.
+
+| Game | Catatan lama (Blocked) | Cek 25 Desember 2026 |
+|---|---|---|
+| Fruit Quest Master (#39) | Susah cair, tidak cair | Berhasil: Rp1.213 (DANA) |
+| Fruit Slice Rush (#1) | Tidak cair | Berhasil: Rp449, Rp282 (DANA) |
+| Juicy Blade (#51) | Penarikan bermasalah atau tidak cair | Berhasil: Rp1.094 (DANA) |
+| Happy Bird Sort (#29) | Hanya Rp150 cair lama, kemungkinan tidak cair | Berhasil: Rp1.128, Rp72 (OVO) |
+| Monster Clear (#7) | Tidak cair | Diajukan: Rp100 (3 kali), Rp50 |
+
 ### Daftar lengkap
 
 | No. | Game | Package `com` | Developer / perusahaan | Keterangan |

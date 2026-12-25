@@ -145,9 +145,9 @@ public class MainActivity extends Activity {
             final BlockedRegistry.DetectedApp app = detectedMap.get(item.id);
 
             GradientDrawable itemBg = new GradientDrawable();
-            itemBg.setColor(isInstalled ? Color.parseColor("#2E1010") : Color.parseColor("#1A1A1A"));
+            itemBg.setColor(isInstalled ? Color.parseColor(item.isSoft() ? "#2E2210" : "#2E1010") : Color.parseColor("#1A1A1A"));
             itemBg.setCornerRadius(16);
-            itemBg.setStroke(isInstalled ? 3 : 1, isInstalled ? Color.parseColor("#D32F2F") : Color.parseColor("#2A2A2A"));
+            itemBg.setStroke(isInstalled ? 3 : 1, isInstalled ? Color.parseColor(item.isSoft() ? "#E65100" : "#D32F2F") : Color.parseColor("#2A2A2A"));
 
             LinearLayout row = new LinearLayout(this);
             row.setOrientation(LinearLayout.VERTICAL);
@@ -165,7 +165,7 @@ public class MainActivity extends Activity {
 
             TextView nameTv = new TextView(this);
             nameTv.setText(item.id + ". " + item.name);
-            nameTv.setTextColor(isInstalled ? Color.parseColor("#FF5252") : Color.WHITE);
+            nameTv.setTextColor(isInstalled ? Color.parseColor(item.isSoft() ? "#FFB74D" : "#FF5252") : Color.WHITE);
             nameTv.setTextSize(15);
             nameTv.setTypeface(null, Typeface.BOLD);
             LinearLayout.LayoutParams nameParams = new LinearLayout.LayoutParams(
@@ -174,14 +174,14 @@ public class MainActivity extends Activity {
             topRow.addView(nameTv);
 
             TextView badgeTv = new TextView(this);
-            badgeTv.setText(isInstalled ? "TERPASANG!" : "Aman");
-            badgeTv.setTextColor(isInstalled ? Color.WHITE : Color.parseColor("#81C784"));
+            badgeTv.setText(item.isSoft() ? (isInstalled ? "SOFT - PERINGATAN" : "Soft") : (isInstalled ? "TERPASANG!" : "Aman"));
+            badgeTv.setTextColor(isInstalled || item.isSoft() ? Color.WHITE : Color.parseColor("#81C784"));
             badgeTv.setTextSize(11);
             badgeTv.setTypeface(null, Typeface.BOLD);
             badgeTv.setPadding(14, 6, 14, 6);
 
             GradientDrawable badgeBg = new GradientDrawable();
-            badgeBg.setColor(isInstalled ? Color.parseColor("#C62828") : Color.parseColor("#1B5E20"));
+            badgeBg.setColor(item.isSoft() ? Color.parseColor("#E65100") : Color.parseColor(isInstalled ? "#C62828" : "#1B5E20"));
             badgeBg.setCornerRadius(8);
             badgeTv.setBackground(badgeBg);
             topRow.addView(badgeTv);
@@ -204,7 +204,7 @@ public class MainActivity extends Activity {
             row.addView(notesTv);
 
             // Jika terpasang, tambahkan tombol Hapus
-            if (isInstalled && app != null) {
+            if (isInstalled && app != null && !item.isSoft()) {
                 GradientDrawable delBtnBg = new GradientDrawable();
                 delBtnBg.setColor(Color.parseColor("#D32F2F"));
                 delBtnBg.setCornerRadius(10);

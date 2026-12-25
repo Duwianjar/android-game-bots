@@ -54,6 +54,8 @@ public class BlockedAlertActivity extends Activity {
         String devName = item != null ? item.developer : "Tidak diketahui";
         String notes = item != null ? item.notes : "Aplikasi ini terdaftar di daftar Blocked.";
 
+        final boolean soft = item != null && item.isSoft();
+
         // Root ScrollView
         ScrollView scrollView = new ScrollView(this);
         scrollView.setBackgroundColor(Color.parseColor("#121212"));
@@ -66,7 +68,7 @@ public class BlockedAlertActivity extends Activity {
 
         // Header Merah Peringatan
         GradientDrawable headerBg = new GradientDrawable();
-        headerBg.setColor(Color.parseColor("#B71C1C"));
+        headerBg.setColor(Color.parseColor(soft ? "#E65100" : "#B71C1C"));
         headerBg.setCornerRadius(24);
 
         LinearLayout headerLayout = new LinearLayout(this);
@@ -81,14 +83,14 @@ public class BlockedAlertActivity extends Activity {
         iconText.setGravity(Gravity.CENTER);
 
         TextView titleText = new TextView(this);
-        titleText.setText("PERINGATAN APLIKASI BLOCKED!");
+        titleText.setText(soft ? "PERINGATAN: SOFT BLOCKED" : "PERINGATAN APLIKASI BLOCKED!");
         titleText.setTextColor(Color.WHITE);
         titleText.setTextSize(20);
         titleText.setTypeface(null, Typeface.BOLD);
         titleText.setGravity(Gravity.CENTER);
 
         TextView subTitleText = new TextView(this);
-        subTitleText.setText("Aplikasi tidak cair / terblokir terdeteksi di HP Anda!");
+        subTitleText.setText(soft ? "Pernah bermasalah, tetapi penarikan sempat berhasil atau diajukan." : "Aplikasi tidak cair / terblokir terdeteksi di HP Anda!");
         subTitleText.setTextColor(Color.parseColor("#FFCDD2"));
         subTitleText.setTextSize(14);
         subTitleText.setGravity(Gravity.CENTER);
@@ -149,7 +151,7 @@ public class BlockedAlertActivity extends Activity {
                 }
             }
         });
-        layout.addView(btnUninstall);
+        if (!soft) layout.addView(btnUninstall);
 
         GradientDrawable btnCloseBg = new GradientDrawable();
         btnCloseBg.setColor(Color.parseColor("#424242"));

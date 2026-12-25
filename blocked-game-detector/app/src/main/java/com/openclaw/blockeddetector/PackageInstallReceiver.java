@@ -42,7 +42,7 @@ public class PackageInstallReceiver extends BroadcastReceiver {
                 alertIntent.putExtra("actual_package", packageName);
                 alertIntent.putExtra("actual_label", label);
                 alertIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-                context.startActivity(alertIntent);
+                if (!match.isSoft()) context.startActivity(alertIntent);
             }
         }
     }

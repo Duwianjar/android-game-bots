@@ -1,8 +1,24 @@
 package com.openclaw.blockeddetector;
 
 import java.io.Serializable;
+import java.util.HashMap;
+import java.util.Map;
 
 public class BlockedItem implements Serializable {
+    // Soft blocked: hanya diberi peringatan. Isinya hasil cek riwayat penarikan.
+    private static final Map<String, String> SOFT = new HashMap<>();
+    static {
+        SOFT.put("com.lucky.fruit.quest", "Berhasil Rp1.213 (DANA).");
+        SOFT.put("com.fruit.slicerush", "Berhasil Rp449 dan Rp282 (DANA).");
+        SOFT.put("com.lucky.juicyBlasde", "Berhasil Rp1.094 (DANA).");
+        SOFT.put("com.kingu.birdsort", "Berhasil Rp1.128 dan Rp72 (OVO).");
+        SOFT.put("com.antiboom.puzzle.monster.clear.game", "Diajukan Rp100 (3 kali) dan Rp50.");
+    }
+
+    public boolean isSoft() {
+        return SOFT.containsKey(packageName);
+    }
+
     public final int id;
     public final String name;
     public final String packageName;
@@ -15,7 +31,8 @@ public class BlockedItem implements Serializable {
         this.name = name;
         this.packageName = packageName != null ? packageName.trim() : "";
         this.developer = developer;
-        this.notes = notes;
+        String cek = SOFT.get(this.packageName);
+        this.notes = cek == null ? notes : notes + " Cek 25/12/2026: " + cek;
         this.keywords = keywords != null ? keywords : new String[0];
     }
 

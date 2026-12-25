@@ -50,6 +50,9 @@ public class NotificationHelper {
                 PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M ? PendingIntent.FLAG_IMMUTABLE : 0)
         );
 
+        String judul = item.isSoft() ? "Peringatan: game soft blocked" : "⚠️ APLIKASI BLOCKED TERDETEKSI!";
+        String saran = item.isSoft() ? "Hanya peringatan. Pantau penarikannya." : "Ketuk untuk menghapus aplikasi ini sekarang.";
+
         Notification.Builder builder;
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             builder = new Notification.Builder(context, CHANNEL_ID);
@@ -58,7 +61,7 @@ public class NotificationHelper {
             builder.setPriority(Notification.PRIORITY_MAX);
         }
 
-        builder.setContentTitle("⚠️ APLIKASI BLOCKED TERDETEKSI!")
+        builder.setContentTitle(judul)
                 .setContentText(item.name + " (" + actualPackage + ") ada di HP!")
                 .setSmallIcon(android.R.drawable.stat_notify_error)
                 .setAutoCancel(true)
@@ -66,8 +69,8 @@ public class NotificationHelper {
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN) {
             Notification.BigTextStyle style = new Notification.BigTextStyle()
-                    .setBigContentTitle("⚠️ APLIKASI BLOCKED TERDETEKSI!")
-                    .bigText("Game: " + item.name + "\nPackage: " + actualPackage + "\nAlasan: " + item.notes + "\n\nKetuk untuk menghapus aplikasi ini sekarang.");
+                    .setBigContentTitle(judul)
+                    .bigText("Game: " + item.name + "\nPackage: " + actualPackage + "\nAlasan: " + item.notes + "\n\n" + saran);
             builder.setStyle(style);
         }
 

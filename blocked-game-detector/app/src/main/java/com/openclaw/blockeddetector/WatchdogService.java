@@ -69,7 +69,7 @@ public class WatchdogService extends Service {
                 alertIntent.putExtra("actual_package", app.actualPackage);
                 alertIntent.putExtra("actual_label", app.actualLabel);
                 alertIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-                startActivity(alertIntent);
+                if (!app.item.isSoft()) startActivity(alertIntent);
             }
         }
         // Bersihkan cache jika aplikasi sudah di-uninstall
