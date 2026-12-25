@@ -237,6 +237,27 @@ Keterangan kategori: game-game ini **susah, tetapi tetap cair**. Data pencairan 
 
 ## Daftar Blocked
 
+### Prioritas Blocked: tidak bakal cair (cek 25 Desember 2026)
+
+Penarikan masih menunggu di dalam game. Dicatat sebagai tidak bakal cair.
+
+| Prioritas | Game | Package `com` | Penarikan | Status di game |
+|---:|---|---|---|---|
+| 1 | Magic Knife Blast | `com.starlightcube.magicknifeblast` | Rp578 (22/12) | Tertunda |
+| 2 | Magic Star Crush Journey | `com.starlightgame.magicstarcrushjourney` | Rp434,01 (24/12) | Tertunda |
+| 3 | MasterFlipKnifePro | `com.qieqiefruits.masterflipknifepro` | Rp254 (22/12) | Meninjau |
+| 4 | SliceBladeSplash | `com.suncollecter.slicebladesplash` | Rp211 (22/12) | Meninjau |
+| 5 | Cut Fruit Winner | `com.starlightgame.cutfruitwinner` | Rp68,99 (21/12) | Tertunda |
+
+Hasil cek lain pada hari yang sama (status dari riwayat di game, belum dicocokkan dengan mutasi DANA/OVO):
+
+- **Berhasil:** Fruit Quest Master Rp1.213; Fruit Slice Rush Rp449 dan Rp282; Juicy Blade Rp1.094; Happy Bird Sort Rp1.128 dan Rp72 (OVO).
+- **Diajukan:** Monster Clear Rp100 (3 kali) dan Rp50; Candy Tile Rp50, Rp50, dan Rp300.
+- **Riwayat kosong:** Bubble Crush, Dessert Crush, Universe Match, Garden Badges.
+- **Belum terbaca:** Sea Synth, Cute Fairy Blast Tale, Gem Pet Blast, Fun Drop.
+
+### Daftar lengkap
+
 | No. | Game | Package `com` | Developer / perusahaan | Keterangan |
 |---:|---|---|---|---|
 | 1 | Fruit Slice Rush | `com.fruit.slicerush` | MNJJ Ventures / MNJJ Enterprises LLC | **Tidak cair; kemungkinan ikut terblokir.** |
