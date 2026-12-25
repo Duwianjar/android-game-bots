@@ -93,7 +93,7 @@ def activity_depan():
 SUDUT = ((570, 95, 710, 200), (10, 95, 150, 200))  # kanan atas dulu; kiri atas sering berisi ikon suara
 
 
-def cari_tombol_tutup(gambar):
+def cari_tombol_tutup(gambar, pucat=False):
     """Titik tengah ikon tutup (X, >, >>, >|) di pojok atas, atau None.
 
     Dibaca dari gambar karena ikon iklan tidak muncul di daftar elemen Android.
@@ -111,7 +111,10 @@ def cari_tombol_tutup(gambar):
         latar = sorted(terangnya.values())[len(terangnya) // 2]
         if sum(abs(v - latar) < 30 for v in terangnya.values()) < 0.6 * len(terangnya):
             continue  # latar ramai (video masih diputar)
-        sisa = {k for k, v in terangnya.items() if abs(v - latar) > 90}
+        if pucat:  # ikon putih di atas latar terang, kontrasnya rendah
+            sisa = {k for k, v in terangnya.items() if v > 245 and v - latar > 18}
+        else:
+            sisa = {k for k, v in terangnya.items() if abs(v - latar) > 90}
         calon = []
         while sisa:
             tumpukan = [sisa.pop()]
@@ -133,7 +136,7 @@ def cari_tombol_tutup(gambar):
         if calon:
             # Ikon tutup ada di sisi paling tepi; tulisan di sebelahnya diabaikan.
             return min(calon) if x1 < lebar // 2 else max(calon)
-    return None
+    return None if pucat else cari_tombol_tutup(gambar, pucat=True)
 
 
 def main():
